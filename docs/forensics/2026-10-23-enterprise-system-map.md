@@ -395,3 +395,58 @@ The Monday audit of the independent Master Advertising Platform is recorded in [
 5. Preserve the 18 governed identities; do not promote the 24th repository, `Paypal_Portal`, into a new system identity.
 
 This addendum records source, schema, RLS, Edge Function, auth, provider, CI, deployment, and recovery findings within the accessible evidence boundary. It does not certify MAP, CMGIO, the dashboard, or any of the 18 governed systems for production.
+
+
+### Forensic addendum — November 23, 2026: SYS-AGENCYFLOW-001 AgencyFlow
+
+The Monday audit of AgencyFlow is recorded in [the November 23 AgencyFlow recovery addendum](addenda/2026-11-23-agencyflow-recovery-audit.md). The reviewed `standalone-crm` and `Leadstack-Clone` trees are unchanged from the November 16 inventory hashes, but deeper inspection found a critical ownership/identity conflict: the implemented CRM capability family is branded as T.H.E.L.M.A. CRM and Leadstack while `SYS-AGENCYFLOW-001` remains a separate `RECOVERY_REQUIRED` identity. The audit also records incomplete provider execution, inactive canonical CI, test/mock production boundaries, missing restore evidence and an authorization-policy contradiction for future external Leadstack actions. Findings F-30 through F-34 and exact blob/commit evidence are in the addendum.
+
+The 18 governed identities remain unchanged. AgencyFlow is not promoted from `RECOVERY_REQUIRED`; no runtime, production or provider certification is claimed.
+
+### Next forensic pass
+
+1. Continue with `SYS-CLIMATE-001` ClimateTrack Pro source, dataset/provenance, route, deployment and runtime recovery.
+2. Resolve the AgencyFlow/Leadstack/T.H.E.L.M.A. ownership contract without merging governed identities.
+3. Encode T.H.E.L.M.A. queueing for external Leadstack actions before adding provider-facing tools.
+4. Activate exact-SHA CI, lock dependencies, establish production database/deployment binding and complete a restore drill before AgencyFlow certification.
+5. Preserve all 18 governed identities and treat repository count separately from system identity count.
+
+This addendum records source, schema/RLS, Edge Function, auth, provider, CI, deployment and recovery evidence within the accessible boundary. It does not certify AgencyFlow, Leadstack, T.H.E.L.M.A. CRM, the dashboard or any other governed system for production.
+
+
+### Forensic addendum — November 30, 2026: SYS-CLIMATE-001 ClimateTrack Pro
+
+The Monday audit of ClimateTrack Pro is recorded in [the November 30 ClimateTrack recovery addendum](addenda/2026-11-30-climatetrack-recovery-audit.md). The system remains a separate `RECOVERY_REQUIRED` identity. The three historical source repositories named in the canonical sweep—`HisMajesty0225/ClimateTracPro`, `ClimateTrack-Pro` and `climatetrack-pro1`—all returned `404 Not Found` through current GitHub access. The current 24-repository inventory contains registry and reconciliation evidence but no first-class ClimateTrack application, schema, route, provider adapter, workflow runtime, deployment or recovery package. This prevents current source, dependency, auth, dataset, calculation, reporting, CI, deployment and restore verification.
+
+Findings F-35 through F-38 record the source/provenance blocker, the difference between control-plane metadata and implementation, the missing dataset/calculation/reporting authority, and the unverified security/operations boundary. Finding F-39 records a separate changed-source risk: new Render cutover material establishes a January 1, 2027 Vercel retirement date but the reviewed n8n exports remain inactive and contain placeholder/unverified provider endpoints; the changed VisionWeaver dashboard link is not deployment proof.
+
+The 18 governed identities remain unchanged. No runtime, database, provider, secret, workflow or deployment mutation was performed, and no production certification is claimed.
+
+### Next forensic pass
+
+1. Continue with `SYS-PUBLISH-001` Publishing & Media Studio: canonical corpus, catalog/rights/provenance, editorial/release workflows, accessibility, routes, CI, distribution and recovery evidence.
+2. Recover an authoritative ClimateTrack source or provenance-complete export; record exact commit/tree hashes and compare all three lineage repositories before importing code.
+3. Define ClimateTrack dataset/API provenance, calculation authority, tenant model, reporting/submission boundary and evidence receipts before schema or provider activation.
+4. Complete the Render cutover verification for changed logistics and VisionWeaver sources: exact-SHA binding, server-side secrets, authenticated staging tests, restore evidence and approved live receipts.
+5. Preserve all 18 governed identities and keep repository count separate from system identity count.
+
+This addendum records source, specification, dependency, route, migration/RLS, Edge Function, auth, provider, CI, deployment and recovery evidence within the accessible boundary. It does not certify ClimateTrack, Render, the logistics workflows, VisionWeaver, the dashboard or any other governed system for production.
+
+### Forensic addendum — December 7, 2026: SYS-PUBLISH-001 Publishing & Media Studio
+
+The Monday audit is recorded in [the December 7 Publishing recovery addendum](addenda/2026-12-07-publishing-media-recovery-audit.md). SYS-PUBLISH-001 remains separate and SPECIFICATION_ONLY. Specifications and creative repositories exist, but no independent executable workspace, complete publishing schema, verified distribution connector or production deployment was found.
+
+F-40 through F-45 record the identity/runtime boundary, premature book-completion transition, missing canon/edition/rights/accessibility/release lineage, fragmented external corpus authority, publishing-specific CI gaps and stale deployment/recovery evidence before Vercel retirement. All 24 repository trees were hash-compared; no tracked source changed after November 30 outside the branch's excluded inventory self-reference. The branch now reconciles the two Render-cutover governance files from main commit 6fe4d8a645ef9e0f21b0d775cb4fefe944d49907.
+
+The 18 identities remain unchanged. No runtime, database, provider, credential, publication or deployment mutation occurred.
+
+### Next forensic pass
+
+1. Audit SYS-IAM-001 IAM / Self-Help.
+2. Assign F-40–F-45 and replace book complete with draft/package-ready plus evidence gates.
+3. Build a hash-complete corpus/rights manifest.
+4. Complete exact-SHA Render and restore evidence before Vercel retirement.
+5. Preserve all 18 identities and keep repository count separate.
+
+This addendum records evidence within the accessible boundary and does not certify Publishing, VisionWeaver, the creative repositories or distribution channels.
+
