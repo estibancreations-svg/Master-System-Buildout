@@ -431,3 +431,22 @@ The 18 governed identities remain unchanged. No runtime, database, provider, sec
 5. Preserve all 18 governed identities and keep repository count separate from system identity count.
 
 This addendum records source, specification, dependency, route, migration/RLS, Edge Function, auth, provider, CI, deployment and recovery evidence within the accessible boundary. It does not certify ClimateTrack, Render, the logistics workflows, VisionWeaver, the dashboard or any other governed system for production.
+
+### Forensic addendum — December 7, 2026: SYS-PUBLISH-001 Publishing & Media Studio
+
+The Monday audit is recorded in [the December 7 Publishing recovery addendum](addenda/2026-12-07-publishing-media-recovery-audit.md). SYS-PUBLISH-001 remains separate and SPECIFICATION_ONLY. Specifications and creative repositories exist, but no independent executable workspace, complete publishing schema, verified distribution connector or production deployment was found.
+
+F-40 through F-45 record the identity/runtime boundary, premature book-completion transition, missing canon/edition/rights/accessibility/release lineage, fragmented external corpus authority, publishing-specific CI gaps and stale deployment/recovery evidence before Vercel retirement. All 24 repository trees were hash-compared; no tracked source changed after November 30 outside the branch's excluded inventory self-reference. The branch now reconciles the two Render-cutover governance files from main commit 6fe4d8a645ef9e0f21b0d775cb4fefe944d49907.
+
+The 18 identities remain unchanged. No runtime, database, provider, credential, publication or deployment mutation occurred.
+
+### Next forensic pass
+
+1. Audit SYS-IAM-001 IAM / Self-Help.
+2. Assign F-40–F-45 and replace book complete with draft/package-ready plus evidence gates.
+3. Build a hash-complete corpus/rights manifest.
+4. Complete exact-SHA Render and restore evidence before Vercel retirement.
+5. Preserve all 18 identities and keep repository count separate.
+
+This addendum records evidence within the accessible boundary and does not certify Publishing, VisionWeaver, the creative repositories or distribution channels.
+
