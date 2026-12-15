@@ -450,3 +450,6 @@ The 18 identities remain unchanged. No runtime, database, provider, credential, 
 
 This addendum records evidence within the accessible boundary and does not certify Publishing, VisionWeaver, the creative repositories or distribution channels.
 
+### Forensic addendum — December 14, 2026: SYS-IAM-001 IAM / Self-Help
+
+See [the IAM audit](addenda/2026-12-14-iam-self-help-audit.md) for F-46 through F-48 and the follow-up on F-24. Dashboard sign-in exists in source; standalone IAM recovery and revocation remain unimplemented. Provider and deployment behavior were not runtime verified. The 24 repository trees showed no path/blob changes against December 7 before this documentation update, excluding the inventory itself. All 18 identities remain separate. Next: SYS-TELECOM-001 Telecommunications.

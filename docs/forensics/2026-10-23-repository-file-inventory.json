@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "inventory_on": "2026-12-07",
-  "scope": "Tracked file paths and blob hashes on the 24 accessible repositories. Comparison covers November 30 through December 7, 2026; all recursive trees were complete. No repository source changed after the November 30 baseline outside the rolling forensic branch's intentionally excluded inventory self-reference. Master-System-Buildout reflects the Publishing audit branch reconciled with main commit 6fe4d8a645ef9e0f21b0d775cb4fefe944d49907. The inventory excludes its own file.",
+  "inventory_on": "2026-12-14",
+  "scope": "Tracked paths and blob hashes across 24 accessible repositories. December 7 to December 14 comparison used complete recursive trees. Master-System-Buildout reflects the audit branch; other repositories reflect main. Excludes the inventory itself.",
   "repositories": [
     {
       "name": "estibancreations-svg/-Five-Stations-Learning-Serie",
@@ -4428,8 +4428,8 @@
         ],
         [
           "docs/forensics/2026-10-23-enterprise-system-map.md",
-          "2a0103513a38604641ef2bfb4bbac66c9e8a1138",
-          66236
+          "d6c4b96079ff12e084e7d8a7cad002d656b8ae90",
+          66793
         ],
         [
           "docs/forensics/addenda/2026-11-16-map-recovery-audit.md",
@@ -4450,6 +4450,11 @@
           "docs/forensics/addenda/2026-12-07-publishing-media-recovery-audit.md",
           "e600cb14561eb8e4b314eb11cac58c21b4801d87",
           8027
+        ],
+        [
+          "docs/forensics/addenda/2026-12-14-iam-self-help-audit.md",
+          "7b094f9c6fbc3aa181853fd1ce7d27c98fc15c50",
+          4860
         ],
         [
           "docs/operations/2026-10-01-CROSS-SYSTEM-SESSION-HANDOFF.md",
